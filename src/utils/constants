@@ -1,0 +1,5 @@
+export const SIDEBAR_STATE = {
+  ICON: "icon",
+  NORMAL: "normal",
+  EXPANDED: "expanded",
+};
